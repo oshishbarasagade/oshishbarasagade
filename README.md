@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Oshish Barsagade — Indie Developer, AI Builder &amp; Video Editor" width="100%" />
+<img src="./assets/hero-v2.svg" alt="Oshish Barsagade — Indie Developer, AI Builder &amp; Video Editor" width="100%" />
 
 <br /><br />
 
