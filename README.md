@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Oshish Barsagade — Indie Developer, AI Builder &amp; Video Editor" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Oshish Barsagade — Indie Developer, AI Builder &amp; Video Editor" width="100%" />
 
-<br />
-
-<a href="https://oshish.space">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=34&lines=Building+local-first+tools+%26+AI+video+products;Crafting+high-retention+edits+%26+motion+graphics;Founder+%40rapidlyGrow+%C2%B7+Shipping+from+Nagpur%2C+India" alt="Animated typing bio" />
-</a>
-
-<br />
+<br /><br />
 
 [![Website](https://img.shields.io/badge/Website-oshish.space-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://oshish.space)
 [![Portfolio](https://img.shields.io/badge/Editing-oshish.com-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://oshish.com)
