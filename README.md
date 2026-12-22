@@ -1,16 +1,18 @@
 <div align="center">
 
-# Hi, I'm Oshish Barsagade
-
-**Indie Developer · AI Builder · Visual Storyteller**
-
-Building local-first tools, AI video products, and clean web experiences from **Nagpur, India**.
+<img src="./assets/hero.svg" alt="Oshish Barsagade — Indie Developer, AI Builder &amp; Video Editor" width="100%" />
 
 <br />
 
-[![Website](https://img.shields.io/badge/Website-oshish.space-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oshish.space)
-[![Portfolio](https://img.shields.io/badge/Portfolio-oshish.com-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://oshish.com)
-[![Email](https://img.shields.io/badge/Email-oshishb%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oshishb@gmail.com)
+<a href="https://oshish.space">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=34&lines=Building+local-first+tools+%26+AI+video+products;Crafting+high-retention+edits+%26+motion+graphics;Founder+%40rapidlyGrow+%C2%B7+Shipping+from+Nagpur%2C+India" alt="Animated typing bio" />
+</a>
+
+<br />
+
+[![Website](https://img.shields.io/badge/Website-oshish.space-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://oshish.space)
+[![Portfolio](https://img.shields.io/badge/Editing-oshish.com-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://oshish.com)
+[![Email](https://img.shields.io/badge/Email-oshishb%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:oshishb@gmail.com)
 
 </div>
 
@@ -19,51 +21,80 @@ Building local-first tools, AI video products, and clean web experiences from **
 ### About Me
 
 - Building practical, fast software ([oshish.space](https://oshish.space)) — from **local-first creative tools** to **AI video intelligence** platforms
-- Founder at **rapidlyGrow**
-- Also a **Video Editor & Motion Designer** ([oshish.com](https://oshish.com)) — bridging code and visual storytelling
+- Founder at **rapidlyGrow** — AI-powered content & growth tools
+- **Video Editor & Motion Designer** ([oshish.com](https://oshish.com)) — bridging code and visual storytelling
 - Based in **Nagpur, India**
 
 ---
 
 ### Featured Projects
 
-| Project | What it does | Focus |
-| :--- | :--- | :--- |
-| [**kept-canvas**](https://github.com/oshishbarasagade/kept-canvas) | Minimal, local-first infinite canvas for images, videos, and notes — free, offline, no account. | `Local-first` · `TypeScript` |
-| [**opticam-ai**](https://github.com/oshishbarasagade/opticam-ai) | Real-time CCTV AI platform with YOLOv8 & YOLO-World detection, crowd analytics, OCR, semantic search & video Q&A. | `Computer Vision` · `Python` |
-| [**cctv-ai-video-intelligence**](https://github.com/oshishbarasagade/cctv-ai-video-intelligence) | Turns silent CCTV footage into searchable, time-aware, grounded insights using YOLOv8 + BLIP + Claude + Supabase. | `AI` · `Supabase` · `Claude` |
-| [**replyflow-ai**](https://github.com/oshishbarasagade/replyflow-ai) | AI-powered YouTube comment management platform with smart replies, analytics, templates & automated workflows. | `SaaS` · `AI` · `TypeScript` |
-| [**oshish.tech**](https://github.com/oshishbarasagade/oshish.tech) | Personal developer portfolio showcasing projects and experiments. | `Next.js` · `Tailwind CSS` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oshishbarasagade/kept-canvas"><b>kept-canvas</b></a><br />
+      <sub>Minimal, local-first infinite canvas for images, videos, and notes — free, offline, no account.</sub><br /><br />
+      <code>Local-first</code> <code>TypeScript</code> <code>Canvas</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oshishbarasagade/opticam-ai"><b>opticam-ai</b></a><br />
+      <sub>Real-time CCTV AI platform with YOLOv8 &amp; YOLO-World detection, crowd analytics, OCR &amp; video Q&amp;A.</sub><br /><br />
+      <code>Computer Vision</code> <code>YOLOv8</code> <code>Python</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oshishbarasagade/cctv-ai-video-intelligence"><b>cctv-ai-video-intelligence</b></a><br />
+      <sub>Turns silent CCTV footage into searchable, time-aware, grounded insights using YOLOv8 + BLIP + Claude + Supabase.</sub><br /><br />
+      <code>AI</code> <code>Claude</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oshishbarasagade/replyflow-ai"><b>replyflow-ai</b></a><br />
+      <sub>AI-powered YouTube comment management platform with smart replies, analytics, templates &amp; workflows.</sub><br /><br />
+      <code>SaaS</code> <code>AI</code> <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oshishbarasagade/label-truth-finder"><b>label-truth-finder</b></a><br />
+      <sub>Mobile-first AI food label scanner that analyzes ingredients and exposes misleading marketing claims.</sub><br /><br />
+      <code>React Native</code> <code>Expo</code> <code>Claude</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/oshishbarasagade/oshish.tech"><b>oshish.tech</b></a><br />
+      <sub>Personal developer portfolio showcasing AI products, local-first tools, and web experiments.</sub><br /><br />
+      <code>Next.js</code> <code>Tailwind CSS</code> <code>TypeScript</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Tech Stack
+### Stack &amp; Tools
 
-**Languages & Web**
+<div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB)
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
 
-**AI, Backend & Infra**
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
 
-![Supabase](https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-0d1117?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF)
+![After Effects](https://img.shields.io/badge/After_Effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF)
+![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-0d1117?style=for-the-badge&logo=davinciresolve&logoColor=white)
 
-**Creative & Video**
-
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-18181B?style=flat-square&logo=adobepremierepro&logoColor=9999FF)
-![After Effects](https://img.shields.io/badge/After_Effects-18181B?style=flat-square&logo=adobeaftereffects&logoColor=9999FF)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-18181B?style=flat-square&logo=davinciresolve&logoColor=white)
+</div>
 
 ---
 
 <div align="center">
-  <sub>Shipping small, useful things that actually work.</sub>
+  <img src="./assets/footer.svg" alt="Shipping small, useful things that actually work." width="100%" />
 </div>
