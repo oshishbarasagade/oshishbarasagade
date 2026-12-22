@@ -18,7 +18,7 @@ Building local-first tools, AI video products, and clean web experiences from **
 
 ### About Me
 
-- Building practical, fast software — from **local-first creative tools** to **AI video intelligence** platforms
+- Building practical, fast software ([oshish.space](https://oshish.space)) — from **local-first creative tools** to **AI video intelligence** platforms
 - Founder at **rapidlyGrow**
 - Also a **Video Editor & Motion Designer** ([oshish.com](https://oshish.com)) — bridging code and visual storytelling
 - Based in **Nagpur, India**
