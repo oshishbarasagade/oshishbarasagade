@@ -83,6 +83,7 @@
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757)
 ![Antigravity](https://img.shields.io/badge/Antigravity-0d1117?style=for-the-badge&logo=googlegemini&logoColor=4285F4)
+
 ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-0d1117?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF)
 ![After Effects](https://img.shields.io/badge/After_Effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF)
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-0d1117?style=for-the-badge&logo=davinciresolve&logoColor=white)
