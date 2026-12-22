@@ -101,29 +101,40 @@
 
 ### Stack &amp; Tools
 
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757)
-![Antigravity](https://img.shields.io/badge/Antigravity-0d1117?style=for-the-badge&logo=googlegemini&logoColor=4285F4)
-
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-0d1117?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF)
-![After Effects](https://img.shields.io/badge/After_Effects-0d1117?style=for-the-badge&logo=adobeaftereffects&logoColor=9999FF)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-0d1117?style=for-the-badge&logo=davinciresolve&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>LANGUAGES &amp; WEB</b></sub><br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind-161b22?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>BACKEND &amp; INFRA</b></sub><br /><br />
+      <img src="https://img.shields.io/badge/Supabase-161b22?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+      <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Vercel-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>AI WORKFLOW</b></sub><br /><br />
+      <img src="https://img.shields.io/badge/Claude_Code-161b22?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/Antigravity-161b22?style=for-the-badge&logo=googlegemini&logoColor=4285F4" alt="Antigravity" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>CREATIVE &amp; VIDEO</b></sub><br /><br />
+      <img src="https://img.shields.io/badge/Pr-Premiere_Pro-161b22?style=for-the-badge&labelColor=312e81" alt="Premiere Pro" />
+      <img src="https://img.shields.io/badge/Ae-After_Effects-161b22?style=for-the-badge&labelColor=312e81" alt="After Effects" />
+      <img src="https://img.shields.io/badge/DaVinci_Resolve-161b22?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
+    </td>
+  </tr>
+</table>
 
 ---
 
