@@ -6,6 +6,9 @@
 
 [![Website](https://img.shields.io/badge/Website-oshish.space-0d1117?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://oshish.space)
 [![Portfolio](https://img.shields.io/badge/Editing-oshish.com-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://oshish.com)
+[![X](https://img.shields.io/badge/X-@oshishbarsagade-0d1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/oshishbarsagade)
+[![Instagram](https://img.shields.io/badge/Instagram-@oshish.ai-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/oshish.ai/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-oshishbarsagade-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/oshishbarsagade/)
 [![Email](https://img.shields.io/badge/Email-oshishb%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:oshishb@gmail.com)
 
 </div>
@@ -15,9 +18,41 @@
 ### About Me
 
 - Building practical, fast software ([oshish.space](https://oshish.space)) — from **local-first creative tools** to **AI video intelligence** platforms
-- Founder at **rapidlyGrow** — AI-powered content & growth tools
-- **Video Editor & Motion Designer** ([oshish.com](https://oshish.com)) — bridging code and visual storytelling
+- Founder &amp; Developer at [**Quiplos**](https://quiplos.com) — AI-powered replies that sound like you
+- Creator at [**RapidlyGrow**](https://www.instagram.com/rapidlygrow.ai/) — **18.1K+ followers** discovering hidden AI tools &amp; hacks daily
+- **Video Editor &amp; Motion Designer** ([oshish.com](https://oshish.com)) — bridging code and visual storytelling
 - Based in **Nagpur, India**
+
+---
+
+### Currently Building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://quiplos.com"><b>Quiplos</b></a> &nbsp;<code>Present</code><br />
+      <sub><b>Founder &amp; Developer</b> — AI-powered replies that sound like you.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.instagram.com/rapidlygrow.ai/"><b>RapidlyGrow</b></a> &nbsp;<code>Present</code><br />
+      <sub><b>Creator · 18.1K+</b> — AI Tools Daily on Instagram.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Content · [`@rapidlygrow.ai`](https://www.instagram.com/rapidlygrow.ai/)
+
+<table>
+  <tr>
+    <td>
+      <a href="https://www.instagram.com/rapidlygrow.ai/"><b>rapidlygrow.ai</b></a> &nbsp;·&nbsp; <sub>RapidlyGrow · AI Tools Daily</sub> &nbsp;<code>18.1K+ followers</code><br /><br />
+      Unlocking hidden AI tools, websites &amp; hacks — daily discoveries in under 60 seconds.<br /><br />
+      <sub><b>Instagram</b> · Brand collabs incl. <b>BLACKBOX.ai</b> · Open for promotions &nbsp;→&nbsp; <a href="https://www.instagram.com/rapidlygrow.ai/"><b>View Instagram ↗</b></a></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
