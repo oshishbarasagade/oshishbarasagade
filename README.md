@@ -8,6 +8,7 @@ Building local-first tools, AI video products, and clean web experiences from **
 
 <br />
 
+[![Website](https://img.shields.io/badge/Website-oshish.space-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oshish.space)
 [![Portfolio](https://img.shields.io/badge/Portfolio-oshish.com-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://oshish.com)
 [![Email](https://img.shields.io/badge/Email-oshishb%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oshishb@gmail.com)
 
