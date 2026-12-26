@@ -29,11 +29,15 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <a href="https://trydaymark.app"><b>DAYMARK</b></a> &nbsp;<code>Live</code><br />
+      <sub><b>Founder &amp; Builder</b> — Quit the habit. Keep the proof. Live on Google Play.</sub>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://quiplos.com"><b>Quiplos</b></a> &nbsp;<code>Present</code><br />
       <sub><b>Founder &amp; Developer</b> — AI-powered replies that sound like you.</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.instagram.com/rapidlygrow.ai/"><b>RapidlyGrow</b></a> &nbsp;<code>Present</code><br />
       <sub><b>Creator · 18.1K+</b> — AI Tools Daily on Instagram.</sub>
     </td>
