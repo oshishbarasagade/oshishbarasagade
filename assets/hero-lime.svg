@@ -1,20 +1,20 @@
 <svg width="840" height="280" viewBox="0 0 840 280" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs>
     <linearGradient id="leftFade" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090d14" stop-opacity="0.90" />
-      <stop offset="30%" stop-color="#090d14" stop-opacity="0.72" />
-      <stop offset="52%" stop-color="#090d14" stop-opacity="0.22" />
-      <stop offset="76%" stop-color="#090d14" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#090d14" stop-opacity="0.18" />
+      <stop offset="0%" stop-color="#050505" stop-opacity="0.97" />
+      <stop offset="36%" stop-color="#050505" stop-opacity="0.88" />
+      <stop offset="56%" stop-color="#050505" stop-opacity="0.32" />
+      <stop offset="78%" stop-color="#050505" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0.22" />
     </linearGradient>
     <linearGradient id="bottomFade" x1="0" y1="175" x2="0" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090d14" stop-opacity="0" />
-      <stop offset="100%" stop-color="#090d14" stop-opacity="0.80" />
+      <stop offset="0%" stop-color="#050505" stop-opacity="0" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0.88" />
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.95" />
+    <linearGradient id="limeAccent" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c6ff00" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#c6ff00" stop-opacity="1" />
+      <stop offset="100%" stop-color="#a3e635" stop-opacity="1" />
     </linearGradient>
     <clipPath id="clip">
       <rect width="840" height="280" rx="16" />
@@ -37,18 +37,20 @@
       transform-origin: 28px 253px;
       animation: fillbar 10s linear infinite;
     }
-    .cursor {
-      animation: blink 1s step-end infinite;
-    }
     .rec-dot {
       animation: blink 1.4s ease-in-out infinite;
+    }
+    .stroke-draw {
+      stroke-dasharray: 240;
+      stroke-dashoffset: 240;
+      animation: draw 2.2s ease-out forwards;
     }
     @keyframes kenburns {
       0% { transform: scale(1.02) translate(0px, 0px); }
       100% { transform: scale(1.07) translate(-8px, -5px); }
     }
     @keyframes ping {
-      0% { transform: scale(1); opacity: 0.75; }
+      0% { transform: scale(1); opacity: 0.8; }
       75%, 100% { transform: scale(2.4); opacity: 0; }
     }
     @keyframes scrub {
@@ -63,10 +65,13 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0.15; }
     }
+    @keyframes draw {
+      to { stroke-dashoffset: 0; }
+    }
   </style>
 
   <g clip-path="url(#clip)">
-    <rect width="840" height="280" fill="#090d14" />
+    <rect width="840" height="280" fill="#050505" />
 
     <!-- Full-bleed horizontal photo with zero edge seams -->
     <image
@@ -80,37 +85,50 @@
       preserveAspectRatio="xMidYMin slice"
     />
 
-    <!-- Seamless left-to-right dark cinema gradient + bottom vignette -->
+    <!-- Pitch-black cinema gradient fade -->
     <rect width="840" height="280" fill="url(#leftFade)" />
     <rect width="840" height="280" fill="url(#bottomFade)" />
 
-    <!-- Top status pill -->
-    <rect x="26" y="21" width="218" height="26" rx="13" fill="#090d14" fill-opacity="0.58" stroke="#ffffff" stroke-opacity="0.18" />
-    <circle class="pulse-ring" cx="38" cy="34" r="4" fill="#10b981" />
-    <circle cx="38" cy="34" r="3.5" fill="#10b981" />
-    <text x="50" y="38" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.4">BUILDING · NAGPUR, INDIA</text>
+    <!-- Top status pill with neon lime live dot -->
+    <rect x="26" y="21" width="222" height="26" rx="13" fill="#050505" fill-opacity="0.72" stroke="#c6ff00" stroke-opacity="0.35" />
+    <circle class="pulse-ring" cx="38" cy="34" r="4" fill="#c6ff00" />
+    <circle cx="38" cy="34" r="3.5" fill="#c6ff00" />
+    <text x="50" y="38" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.4">BUILDING · NAGPUR, INDIA</text>
 
     <!-- Right-side camera REC badge -->
-    <rect x="698" y="21" width="118" height="24" rx="12" fill="#090d14" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.16" />
-    <circle class="rec-dot" cx="712" cy="33" r="3.2" fill="#ef4444" />
-    <text x="722" y="37" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">REC · 25 FPS</text>
+    <rect x="698" y="21" width="118" height="24" rx="12" fill="#050505" fill-opacity="0.68" stroke="#ffffff" stroke-opacity="0.16" />
+    <circle class="rec-dot" cx="712" cy="33" r="3.2" fill="#c6ff00" />
+    <text x="722" y="37" fill="#f5f5f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">REC · 25 FPS</text>
 
-    <!-- Left-aligned crisp headline & roles -->
-    <text x="28" y="130" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
-      Oshish Barsagade<tspan class="cursor" fill="#38bdf8">_</tspan>
+    <!-- Signature Black + Neon Lime selection-box headline -->
+    <text x="28" y="128" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.8">
+      Oshish
     </text>
-    <text x="28" y="164" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">
+
+    <!-- Neon lime highlight box with vector anchor handles (inspired by [ENTER] poster) -->
+    <line x1="158" y1="86" x2="158" y2="138" stroke="#c6ff00" stroke-width="2" />
+    <circle cx="158" cy="84" r="4.5" fill="#c6ff00" />
+    <rect x="163" y="92" width="212" height="46" rx="4" fill="#c6ff00" />
+    <circle cx="375" cy="138" r="4.5" fill="#c6ff00" />
+    <text x="269" y="126" text-anchor="middle" fill="#050505" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">
+      Barsagade
+    </text>
+
+    <!-- Subtitle + animated neon lime brush underline -->
+    <text x="28" y="168" fill="#f5f5f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">
       Indie Developer · AI Builder · Video Editor
     </text>
-    <text x="28" y="190" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <path class="stroke-draw" d="M28 179 Q 135 173 245 178" stroke="#c6ff00" stroke-width="3" stroke-linecap="round" fill="none" />
+
+    <text x="28" y="205" fill="#a3a3a3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
       Local-first tools · AI video · Founder @rapidlyGrow
     </text>
 
-    <!-- Animated timeline scrubber bar -->
-    <rect x="28" y="252" width="784" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.18" />
-    <rect class="timeline-fill" x="28" y="252" width="784" height="3" rx="1.5" fill="url(#accent)" />
+    <!-- Animated neon-lime timeline scrubber bar -->
+    <rect x="28" y="252" width="784" height="3" rx="1.5" fill="#ffffff" fill-opacity="0.16" />
+    <rect class="timeline-fill" x="28" y="252" width="784" height="3" rx="1.5" fill="url(#limeAccent)" />
 
-    <g stroke="#ffffff" stroke-opacity="0.24" stroke-width="1">
+    <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1">
       <line x1="126" y1="247" x2="126" y2="251" />
       <line x1="224" y1="247" x2="224" y2="251" />
       <line x1="322" y1="247" x2="322" y2="251" />
@@ -121,10 +139,10 @@
     </g>
 
     <g class="playhead">
-      <rect x="27" y="243" width="2" height="16" rx="1" fill="#38bdf8" />
-      <polygon points="23,243 33,243 28,248" fill="#38bdf8" />
+      <rect x="27" y="243" width="2" height="16" rx="1" fill="#c6ff00" />
+      <polygon points="23,243 33,243 28,248" fill="#c6ff00" />
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="279" rx="15.5" stroke="#ffffff" stroke-opacity="0.16" />
+  <rect x="0.5" y="0.5" width="839" height="279" rx="15.5" stroke="#c6ff00" stroke-opacity="0.25" />
 </svg>
