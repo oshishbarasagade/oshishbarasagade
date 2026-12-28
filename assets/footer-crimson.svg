@@ -1,0 +1,30 @@
+<svg width="840" height="54" viewBox="0 0 840 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="crimsonLine" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0" />
+      <stop offset="50%" stop-color="#e11d48" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .scan {
+      animation: slide 5s ease-in-out infinite;
+    }
+    .blink {
+      animation: blink 1.1s step-end infinite;
+    }
+    @keyframes slide {
+      0%, 100% { transform: translateX(-180px); opacity: 0.35; }
+      50% { transform: translateX(180px); opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+  <line x1="40" y1="8" x2="800" y2="8" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+  <rect class="scan" x="270" y="7" width="300" height="2" rx="1" fill="url(#crimsonLine)" />
+  <text x="420" y="34" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    Shipping small, useful things that actually work.<tspan class="blink" fill="#e11d48"> ▮</tspan>
+  </text>
+</svg>
