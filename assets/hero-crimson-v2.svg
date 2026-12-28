@@ -105,8 +105,13 @@
       Oshish
     </text>
 
-    <rect x="160" y="92" width="218" height="48" rx="24" fill="#e11d48" />
-    <text x="269" y="126" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.6">
+        <!-- Sharp selection-box style with left stem + corner anchor dots (matching ENTER reference) -->
+    <line x1="160" y1="82" x2="160" y2="138" stroke="#e11d48" stroke-width="2.2" />
+    <circle cx="160" cy="80" r="6" fill="#e11d48" />
+    <circle cx="160" cy="138" r="2.8" fill="#e11d48" />
+    <rect x="166" y="92" width="214" height="47" rx="0" fill="#e11d48" />
+    <circle cx="380" cy="141" r="6" fill="#e11d48" />
+    <text x="273" y="126" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="-0.5">
       Barsagade
     </text>
 
