@@ -4,12 +4,12 @@
 
 <br /><br />
 
-[![Website](https://img.shields.io/badge/Website-oshish.space-e11d48?style=for-the-badge&labelColor=141418&logo=googlechrome&logoColor=white)](https://oshish.space)
-[![Portfolio](https://img.shields.io/badge/Editing-oshish.com-18181b?style=for-the-badge&labelColor=141418&logo=vercel&logoColor=fb7185)](https://oshish.com)
-[![X](https://img.shields.io/badge/X-@oshishbarsagade-18181b?style=for-the-badge&labelColor=141418&logo=x&logoColor=fb7185)](https://x.com/oshishbarsagade)
-[![Instagram](https://img.shields.io/badge/Instagram-@oshish.ai-18181b?style=for-the-badge&labelColor=141418&logo=instagram&logoColor=fb7185)](https://www.instagram.com/oshish.ai/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-oshishbarsagade-18181b?style=for-the-badge&labelColor=141418&logo=linkedin&logoColor=fb7185)](https://www.linkedin.com/in/oshishbarsagade/)
-[![Email](https://img.shields.io/badge/Email-oshishb%40gmail.com-18181b?style=for-the-badge&labelColor=141418&logo=gmail&logoColor=fb7185)](mailto:oshishb@gmail.com)
+[![Website](https://img.shields.io/badge/Website-oshish.space-e11d48?style=for-the-badge&labelColor=be123c&logo=googlechrome&logoColor=white)](https://oshish.space)
+[![Portfolio](https://img.shields.io/badge/Editing-oshish.com-ffffff?style=for-the-badge&labelColor=f4f4f5&logo=vercel&logoColor=18181b)](https://oshish.com)
+[![X](https://img.shields.io/badge/X-@oshishbarsagade-ffffff?style=for-the-badge&labelColor=f4f4f5&logo=x&logoColor=18181b)](https://x.com/oshishbarsagade)
+[![Instagram](https://img.shields.io/badge/Instagram-@oshish.ai-ffffff?style=for-the-badge&labelColor=f4f4f5&logo=instagram&logoColor=E4405F)](https://www.instagram.com/oshish.ai/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-oshishbarsagade-ffffff?style=for-the-badge&labelColor=f4f4f5&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/oshishbarsagade/)
+[![Email](https://img.shields.io/badge/Email-oshishb%40gmail.com-ffffff?style=for-the-badge&labelColor=f4f4f5&logo=gmail&logoColor=EA4335)](mailto:oshishb@gmail.com)
 
 </div>
 
@@ -109,33 +109,33 @@
   <tr>
     <td width="50%" valign="top">
       <sub><b>LANGUAGES &amp; WEB</b></sub><br /><br />
-      <img src="https://img.shields.io/badge/TypeScript-18181b?style=for-the-badge&logo=typescript&logoColor=fb7185" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=fb7185" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Python-18181b?style=for-the-badge&logo=python&logoColor=fb7185" alt="Python" />
-      <img src="https://img.shields.io/badge/Next.js-18181b?style=for-the-badge&logo=nextdotjs&logoColor=fb7185" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=fb7185" alt="React" />
-      <img src="https://img.shields.io/badge/Tailwind-18181b?style=for-the-badge&logo=tailwindcss&logoColor=fb7185" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/TypeScript-ffffff?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-ffffff?style=for-the-badge&logo=javascript&logoColor=EAB308" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=nextdotjs&logoColor=18181b" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=0EA5E9" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
     </td>
     <td width="50%" valign="top">
       <sub><b>BACKEND &amp; INFRA</b></sub><br /><br />
-      <img src="https://img.shields.io/badge/Supabase-18181b?style=for-the-badge&logo=supabase&logoColor=fb7185" alt="Supabase" />
-      <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=for-the-badge&logo=postgresql&logoColor=fb7185" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Docker-18181b?style=for-the-badge&logo=docker&logoColor=fb7185" alt="Docker" />
-      <img src="https://img.shields.io/badge/Vercel-18181b?style=for-the-badge&logo=vercel&logoColor=fb7185" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Git-18181b?style=for-the-badge&logo=git&logoColor=fb7185" alt="Git" />
+      <img src="https://img.shields.io/badge/Supabase-ffffff?style=for-the-badge&logo=supabase&logoColor=16A34A" alt="Supabase" />
+      <img src="https://img.shields.io/badge/PostgreSQL-ffffff?style=for-the-badge&logo=postgresql&logoColor=336791" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=18181b" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <sub><b>AI WORKFLOW</b></sub><br /><br />
-      <img src="https://img.shields.io/badge/Claude_Code-18181b?style=for-the-badge&logo=anthropic&logoColor=fb7185" alt="Claude Code" />
-      <img src="https://img.shields.io/badge/Antigravity-18181b?style=for-the-badge&logo=googlegemini&logoColor=fb7185" alt="Antigravity" />
+      <img src="https://img.shields.io/badge/Claude_Code-ffffff?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/Antigravity-ffffff?style=for-the-badge&logo=googlegemini&logoColor=4285F4" alt="Antigravity" />
     </td>
     <td width="50%" valign="top">
       <sub><b>CREATIVE &amp; VIDEO</b></sub><br /><br />
-      <img src="https://img.shields.io/badge/Pr-Premiere_Pro-18181b?style=for-the-badge&labelColor=e11d48" alt="Premiere Pro" />
-      <img src="https://img.shields.io/badge/Ae-After_Effects-18181b?style=for-the-badge&labelColor=e11d48" alt="After Effects" />
-      <img src="https://img.shields.io/badge/DaVinci_Resolve-18181b?style=for-the-badge&logo=davinciresolve&logoColor=fb7185" alt="DaVinci Resolve" />
+      <img src="https://img.shields.io/badge/Pr-Premiere_Pro-ffffff?style=for-the-badge&labelColor=e11d48" alt="Premiere Pro" />
+      <img src="https://img.shields.io/badge/Ae-After_Effects-ffffff?style=for-the-badge&labelColor=e11d48" alt="After Effects" />
+      <img src="https://img.shields.io/badge/DaVinci_Resolve-ffffff?style=for-the-badge&logo=davinciresolve&logoColor=18181b" alt="DaVinci Resolve" />
     </td>
   </tr>
 </table>
